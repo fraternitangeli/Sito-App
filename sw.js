@@ -4,7 +4,7 @@
  * Offline Caching & Stale-While-Revalidate Update Engine
  */
 
-const CACHE_VERSION = 'v1.2.0-202612081521';
+const CACHE_VERSION = 'v1.2.0-202612091747';
 const CACHE_NAME = 'confrancesco-cache-' + CACHE_VERSION;
 
 const CORE_ASSETS = [
